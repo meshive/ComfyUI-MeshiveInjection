@@ -25,6 +25,8 @@ ComfyUI's built-in Manager cannot install from a Git URL in its default interfac
 
 To follow all downloads, click the **Meshive** button in the top bar. It opens the downloads panel, where you can pause, resume, cancel or retry each download.
 
+For a full example with a real workflow, see [Meshive docs: install a workflow's models into your Pod](https://docs.meshive.ai/recipes/image-video-3d/comfyui-install-workflow-models/).
+
 ### What the button shows
 
 | Button | Meaning | Clicking it |
